@@ -24,7 +24,7 @@ class BaseScraper(ABC):
         timeout: float = 20.0,
         max_retries: int = 3,
         backoff_base: float = 1.0,
-        user_agent: str = "AIPulseBot/0.1 (+https://github.com/ai-pulse)",
+        user_agent: str = "AIPulseBot/0.1 (+https://github.com/francisconguis/AI-Pulse)",
         max_concurrency: int = 5,
     ) -> None:
         self.timeout = timeout

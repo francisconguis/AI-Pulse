@@ -61,8 +61,8 @@ flowchart LR
 ### Option B: Manual Setup (Windows / macOS / Linux)
 
 ```bash
-git clone https://github.com/francisconguis/ai-pulse.git
-cd ai-pulse
+git clone https://github.com/francisconguis/AI-Pulse.git
+cd AI-Pulse
 python -m venv .venv
 ```
 
@@ -172,7 +172,7 @@ pytest -v
 ## Project Structure
 
 ```text
-ai-pulse/
+AI-Pulse/
 ├── dashboard/
 │   └── app.py                    # Interactive Streamlit dashboard
 ├── src/ai_pulse/
